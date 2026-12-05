@@ -1,0 +1,176 @@
+﻿task_id,task,instruction,skill,discovery_id,frames,frame_fraction,episodes_with_skill,episodes_total
+0,arrange_largest_number,"Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",0,0,0,0.0,0,100
+0,arrange_largest_number,"Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",1,1,31283,0.5372039908642866,100,100
+0,arrange_largest_number,"Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",2,2,0,0.0,0,100
+0,arrange_largest_number,"Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",3,3,0,0.0,0,100
+0,arrange_largest_number,"Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",4,5,26950,0.46279600913571345,100,100
+1,build_tower,Build a tower using the wooden blocks and wooden boards.,0,0,0,0.0,0,100
+1,build_tower,Build a tower using the wooden blocks and wooden boards.,1,1,25620,0.35299953153848274,100,100
+1,build_tower,Build a tower using the wooden blocks and wooden boards.,2,2,23570,0.3247540577034363,100,100
+1,build_tower,Build a tower using the wooden blocks and wooden boards.,3,3,0,0.0,0,100
+1,build_tower,Build a tower using the wooden blocks and wooden boards.,4,5,23388,0.32224641075808097,100,100
+2,classify_objects,Sort the objects by category into the three baskets.,0,0,0,0.0,0,100
+2,classify_objects,Sort the objects by category into the three baskets.,1,1,26949,0.386853664838793,93,100
+2,classify_objects,Sort the objects by category into the three baskets.,2,2,50,0.0007177514283253424,1,100
+2,classify_objects,Sort the objects by category into the three baskets.,3,3,7393,0.10612672619218512,45,100
+2,classify_objects,Sort the objects by category into the three baskets.,4,5,35270,0.5063018575406965,100,100
+3,cover_blocks,"Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",0,0,0,0.0,0,100
+3,cover_blocks,"Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",1,1,4094,0.07540150287313982,45,100
+3,cover_blocks,"Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",2,2,0,0.0,0,100
+3,cover_blocks,"Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",3,3,18542,0.341498452924709,100,100
+3,cover_blocks,"Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",4,5,31660,0.5831000442021512,100,100
+4,deposit_coin,Pick up the coin from the holder and insert it precisely into the coin bank.,0,0,0,0.0,0,100
+4,deposit_coin,Pick up the coin from the holder and insert it precisely into the coin bank.,1,1,8672,0.47217684852444736,93,100
+4,deposit_coin,Pick up the coin from the holder and insert it precisely into the coin bank.,2,2,3510,0.1911140150277687,60,100
+4,deposit_coin,Pick up the coin from the holder and insert it precisely into the coin bank.,3,3,0,0.0,0,100
+4,deposit_coin,Pick up the coin from the holder and insert it precisely into the coin bank.,4,5,6184,0.33670913644778394,94,100
+5,arrange_robodojo_letters,"Arrange the letters to spell ""RoboDojo"" in a row.",0,0,0,0.0,0,100
+5,arrange_robodojo_letters,"Arrange the letters to spell ""RoboDojo"" in a row.",1,1,34363,0.5246019266293147,100,100
+5,arrange_robodojo_letters,"Arrange the letters to spell ""RoboDojo"" in a row.",2,2,0,0.0,0,100
+5,arrange_robodojo_letters,"Arrange the letters to spell ""RoboDojo"" in a row.",3,3,0,0.0,0,100
+5,arrange_robodojo_letters,"Arrange the letters to spell ""RoboDojo"" in a row.",4,5,31140,0.4753980733706853,100,100
+6,fasten_screws,Insert and tighten each screw into the nut of the same color.,0,0,0,0.0,0,100
+6,fasten_screws,Insert and tighten each screw into the nut of the same color.,1,1,70522,0.5075643074088468,100,100
+6,fasten_screws,Insert and tighten each screw into the nut of the same color.,2,2,0,0.0,0,100
+6,fasten_screws,Insert and tighten each screw into the nut of the same color.,3,3,0,0.0,0,100
+6,fasten_screws,Insert and tighten each screw into the nut of the same color.,4,5,68420,0.49243569259115316,100,100
+7,fill_egg_holder,"Place the four eggs from the basket into the egg holder, then close the lid.",0,0,0,0.0,0,100
+7,fill_egg_holder,"Place the four eggs from the basket into the egg holder, then close the lid.",1,1,12102,0.28953538446815635,47,100
+7,fill_egg_holder,"Place the four eggs from the basket into the egg holder, then close the lid.",2,2,0,0.0,0,100
+7,fill_egg_holder,"Place the four eggs from the basket into the egg holder, then close the lid.",3,3,7560,0.1808698980812479,41,100
+7,fill_egg_holder,"Place the four eggs from the basket into the egg holder, then close the lid.",4,5,22136,0.5295947174505957,53,100
+8,fill_pen_holder,"Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",0,0,0,0.0,0,100
+8,fill_pen_holder,"Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",1,1,27350,0.38320349716975843,48,100
+8,fill_pen_holder,"Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",2,2,29330,0.41094546881129856,54,100
+8,fill_pen_holder,"Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",3,3,7625,0.10683461301350669,54,100
+8,fill_pen_holder,"Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",4,5,7067,0.09901642100543631,46,100
+9,fold_clothes,Fold the clothes neatly.,0,0,0,0.0,0,100
+9,fold_clothes,Fold the clothes neatly.,1,1,10190,0.3368483686489703,100,100
+9,fold_clothes,Fold the clothes neatly.,2,2,10181,0.3365508578228819,100,100
+9,fold_clothes,Fold the clothes neatly.,3,3,0,0.0,0,100
+9,fold_clothes,Fold the clothes neatly.,4,5,9880,0.3266007735281478,100,100
+10,hang_mugs,Hang all the mugs on the mug rack.,0,0,0,0.0,0,100
+10,hang_mugs,Hang all the mugs on the mug rack.,1,1,24449,0.46346179364206774,100,100
+10,hang_mugs,Hang all the mugs on the mug rack.,2,2,0,0.0,0,100
+10,hang_mugs,Hang all the mugs on the mug rack.,3,3,0,0.0,0,100
+10,hang_mugs,Hang all the mugs on the mug rack.,4,5,28304,0.5365382063579323,100,100
+11,imitate_sorting_sequence,"Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",0,0,45820,0.37899717116908466,100,100
+11,imitate_sorting_sequence,"Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",1,1,18600,0.15384869890320765,99,100
+11,imitate_sorting_sequence,"Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",2,2,0,0.0,0,100
+11,imitate_sorting_sequence,"Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",3,3,7070,0.05847904845406872,70,100
+11,imitate_sorting_sequence,"Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",4,5,49408,0.40867508147363896,100,100
+12,insert_key,"Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",0,0,0,0.0,0,100
+12,insert_key,"Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",1,1,15954,0.8946837146702558,100,100
+12,insert_key,"Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",2,2,920,0.0515926424405563,15,100
+12,insert_key,"Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",3,3,0,0.0,0,100
+12,insert_key,"Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",4,5,958,0.053723642889187975,16,100
+13,insert_tubes,Insert the three tubes into the rack one by one.,0,0,0,0.0,0,100
+13,insert_tubes,Insert the three tubes into the rack one by one.,1,1,15340,0.4773017206509226,100,100
+13,insert_tubes,Insert the three tubes into the rack one by one.,2,2,0,0.0,0,100
+13,insert_tubes,Insert the three tubes into the rack one by one.,3,3,0,0.0,0,100
+13,insert_tubes,Insert the three tubes into the rack one by one.,4,5,16799,0.5226982793490774,100,100
+14,make_kong,"Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",0,0,5470,0.14715773048882194,100,100
+14,make_kong,"Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",1,1,14571,0.3919991391138253,100,100
+14,make_kong,"Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",2,2,0,0.0,0,100
+14,make_kong,"Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",3,3,0,0.0,0,100
+14,make_kong,"Wait for the opponent to discard a tile, then declare a kong with the matching tiles.",4,5,17130,0.46084313039735275,100,100
+15,make_toast,"Pick up two slices of bread, place them into the toaster, and press the lever down.",0,0,0,0.0,0,100
+15,make_toast,"Pick up two slices of bread, place them into the toaster, and press the lever down.",1,1,31372,0.46927541434811226,100,100
+15,make_toast,"Pick up two slices of bread, place them into the toaster, and press the lever down.",2,2,10120,0.1513791659187459,62,100
+15,make_toast,"Pick up two slices of bread, place them into the toaster, and press the lever down.",3,3,300,0.004487524681385748,3,100
+15,make_toast,"Pick up two slices of bread, place them into the toaster, and press the lever down.",4,5,25060,0.3748578950517561,100,100
+16,match_and_pick_from_conveyor,"Remember the first object on the conveyor, then pick the matching object when it appears again.",0,0,34250,0.7916146627837101,100,100
+16,match_and_pick_from_conveyor,"Remember the first object on the conveyor, then pick the matching object when it appears again.",1,1,5564,0.1285998243424398,56,100
+16,match_and_pick_from_conveyor,"Remember the first object on the conveyor, then pick the matching object when it appears again.",2,2,150,0.0034669255304396063,3,100
+16,match_and_pick_from_conveyor,"Remember the first object on the conveyor, then pick the matching object when it appears again.",3,3,1597,0.03691120048074701,19,100
+16,match_and_pick_from_conveyor,"Remember the first object on the conveyor, then pick the matching object when it appears again.",4,5,1705,0.039407386862663527,25,100
+17,organize_table,"Place the alarm clock on the drawer, put the figurine on the stand, place the mouse on the mouse pad, and push the keyboard into the frame.",0,0,0,0.0,0,100
+17,organize_table,"Place the alarm clock on the drawer, put the figurine on the stand, place the mouse on the mouse pad, and push the keyboard into the frame.",1,1,11787,0.1926452561902427,89,100
+17,organize_table,"Place the alarm clock on the drawer, put the figurine on the stand, place the mouse on the mouse pad, and push the keyboard into the frame.",2,2,20128,0.3289695186728773,100,100
+17,organize_table,"Place the alarm clock on the drawer, put the figurine on the stand, place the mouse on the mouse pad, and push the keyboard into the frame.",3,3,3640,0.05949170548337011,26,100
+17,organize_table,"Place the alarm clock on the drawer, put the figurine on the stand, place the mouse on the mouse pad, and push the keyboard into the frame.",4,5,25630,0.41889351965350985,100,100
+18,pack_objects_into_box,Place all the objects into the box with their front sides facing left.,0,0,0,0.0,0,100
+18,pack_objects_into_box,Place all the objects into the box with their front sides facing left.,1,1,35467,0.4256618900170423,95,100
+18,pack_objects_into_box,Place all the objects into the box with their front sides facing left.,2,2,0,0.0,0,100
+18,pack_objects_into_box,Place all the objects into the box with their front sides facing left.,3,3,6960,0.08353136026499604,41,100
+18,pack_objects_into_box,Place all the objects into the box with their front sides facing left.,4,5,40895,0.4908067497179616,99,100
+19,play_Xylophone,Pick up the mallet and strike all xylophone keys from left to right.,0,0,0,0.0,0,100
+19,play_Xylophone,Pick up the mallet and strike all xylophone keys from left to right.,1,1,14302,0.4634177953470287,100,100
+19,play_Xylophone,Pick up the mallet and strike all xylophone keys from left to right.,2,2,0,0.0,0,100
+19,play_Xylophone,Pick up the mallet and strike all xylophone keys from left to right.,3,3,0,0.0,0,100
+19,play_Xylophone,Pick up the mallet and strike all xylophone keys from left to right.,4,5,16560,0.5365822046529712,100,100
+20,play_stacking_toy,Place all stacking toy pieces onto the correct pegs.,0,0,0,0.0,0,100
+20,play_stacking_toy,Place all stacking toy pieces onto the correct pegs.,1,1,34691,0.37501756661802066,100,100
+20,play_stacking_toy,Place all stacking toy pieces onto the correct pegs.,2,2,0,0.0,0,100
+20,play_stacking_toy,Place all stacking toy pieces onto the correct pegs.,3,3,13381,0.14465164045186746,86,100
+20,play_stacking_toy,Place all stacking toy pieces onto the correct pegs.,4,5,44433,0.4803307929301119,100,100
+21,play_tic_tac_toe,Play tic-tac-toe as the first player and fill the board with the opponent.,0,0,16610,0.18912825651302606,100,100
+21,play_tic_tac_toe,Play tic-tac-toe as the first player and fill the board with the opponent.,1,1,39364,0.44821461104026233,100,100
+21,play_tic_tac_toe,Play tic-tac-toe as the first player and fill the board with the opponent.,2,2,1610,0.018332118783020587,32,100
+21,play_tic_tac_toe,Play tic-tac-toe as the first player and fill the board with the opponent.,3,3,200,0.002277281836400073,4,100
+21,play_tic_tac_toe,Play tic-tac-toe as the first player and fill the board with the opponent.,4,5,30040,0.3420477318272909,100,100
+22,plug_in_charger,Plug the charger into the power strip.,0,0,0,0.0,0,100
+22,plug_in_charger,Plug the charger into the power strip.,1,1,5580,0.24140168721609345,72,100
+22,plug_in_charger,Plug the charger into the power strip.,2,2,13375,0.5786285961496863,100,100
+22,plug_in_charger,Plug the charger into the power strip.,3,3,0,0.0,0,100
+22,plug_in_charger,Plug the charger into the power strip.,4,5,4160,0.1799697166342202,54,100
+23,pour_balls_into_vase,Pour all the balls from the cup into the vase.,0,0,0,0.0,0,100
+23,pour_balls_into_vase,Pour all the balls from the cup into the vase.,1,1,2930,0.08662232076866223,33,100
+23,pour_balls_into_vase,Pour all the balls from the cup into the vase.,2,2,5290,0.15639320029563933,55,100
+23,pour_balls_into_vase,Pour all the balls from the cup into the vase.,3,3,12670,0.3745750184774575,53,100
+23,pour_balls_into_vase,Pour all the balls from the cup into the vase.,4,5,12935,0.3824094604582409,73,100
+24,pour_liquid_into_cup,Pour the liquid from the bottle into the cup.,0,0,0,0.0,0,100
+24,pour_liquid_into_cup,Pour the liquid from the bottle into the cup.,1,1,0,0.0,0,100
+24,pour_liquid_into_cup,Pour the liquid from the bottle into the cup.,2,2,0,0.0,0,100
+24,pour_liquid_into_cup,Pour the liquid from the bottle into the cup.,3,3,5782,0.23916280608868298,23,100
+24,pour_liquid_into_cup,Pour the liquid from the bottle into the cup.,4,5,18394,0.760837193911317,77,100
+25,press_by_number,"Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm.",0,0,0,0.0,0,100
+25,press_by_number,"Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm.",1,1,14931,0.3846114216532289,100,100
+25,press_by_number,"Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm.",2,2,0,0.0,0,100
+25,press_by_number,"Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm.",3,3,0,0.0,0,100
+25,press_by_number,"Press the two red buttons the required number of times according to the number cards, then press the blue button to confirm.",4,5,23890,0.6153885783467711,100,100
+26,push_T,Push the T-shaped block to align it precisely with the gray T-shaped pad.,0,0,0,0.0,0,100
+26,push_T,Push the T-shaped block to align it precisely with the gray T-shaped pad.,1,1,15453,0.47984722394733575,67,100
+26,push_T,Push the T-shaped block to align it precisely with the gray T-shaped pad.,2,2,0,0.0,0,100
+26,push_T,Push the T-shaped block to align it precisely with the gray T-shaped pad.,3,3,0,0.0,0,100
+26,push_T,Push the T-shaped block to align it precisely with the gray T-shaped pad.,4,5,16751,0.5201527760526643,75,100
+27,put_bottles_into_dustbin,"Pick up the bottles and throw them into the dustbin, using handover when needed.",0,0,0,0.0,0,100
+27,put_bottles_into_dustbin,"Pick up the bottles and throw them into the dustbin, using handover when needed.",1,1,4930,0.11789745551941841,63,100
+27,put_bottles_into_dustbin,"Pick up the bottles and throw them into the dustbin, using handover when needed.",2,2,15369,0.36753874115171226,94,100
+27,put_bottles_into_dustbin,"Pick up the bottles and throw them into the dustbin, using handover when needed.",3,3,5290,0.12650660034436578,68,100
+27,put_bottles_into_dustbin,"Pick up the bottles and throw them into the dustbin, using handover when needed.",4,5,16227,0.3880572029845035,99,100
+28,sort_nesting_dolls_by_size,"Arrange the five nesting dolls in a row from left to right, from smallest to largest.",0,0,0,0.0,0,100
+28,sort_nesting_dolls_by_size,"Arrange the five nesting dolls in a row from left to right, from smallest to largest.",1,1,13790,0.2340739734863273,89,100
+28,sort_nesting_dolls_by_size,"Arrange the five nesting dolls in a row from left to right, from smallest to largest.",2,2,0,0.0,0,100
+28,sort_nesting_dolls_by_size,"Arrange the five nesting dolls in a row from left to right, from smallest to largest.",3,3,16723,0.28385925008062735,100,100
+28,sort_nesting_dolls_by_size,"Arrange the five nesting dolls in a row from left to right, from smallest to largest.",4,5,28400,0.48206677643304535,100,100
+29,stack_blocks,Stack the three blocks with different textures.,0,0,0,0.0,0,100
+29,stack_blocks,Stack the three blocks with different textures.,1,1,13501,0.5104347826086957,91,100
+29,stack_blocks,Stack the three blocks with different textures.,2,2,0,0.0,0,100
+29,stack_blocks,Stack the three blocks with different textures.,3,3,0,0.0,0,100
+29,stack_blocks,Stack the three blocks with different textures.,4,5,12949,0.4895652173913044,88,100
+30,stack_bowls,Stack the three bowls together.,0,0,0,0.0,0,100
+30,stack_bowls,Stack the three bowls together.,1,1,18157,0.4055255282083352,89,100
+30,stack_bowls,Stack the three bowls together.,2,2,0,0.0,0,100
+30,stack_bowls,Stack the three bowls together.,3,3,240,0.005360253718676018,2,100
+30,stack_bowls,Stack the three bowls together.,4,5,26377,0.5891142180729888,94,100
+31,store_laptop_and_headphones,"Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",0,0,0,0.0,0,100
+31,store_laptop_and_headphones,"Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",1,1,28624,0.5438309837747464,100,100
+31,store_laptop_and_headphones,"Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",2,2,600,0.01139947562412129,8,100
+31,store_laptop_and_headphones,"Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",3,3,0,0.0,0,100
+31,store_laptop_and_headphones,"Hang the headphones on the headphone stand, close the laptop, then place it into the vertical laptop stand.",4,5,23410,0.44476954060113233,100,100
+32,swap_T,"Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",0,0,0,0.0,0,100
+32,swap_T,"Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",1,1,17525,0.6353090447707087,100,100
+32,swap_T,"Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",2,2,5050,0.1830705093347834,100,100
+32,swap_T,"Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",3,3,0,0.0,0,100
+32,swap_T,"Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",4,5,5010,0.18162044589450788,100,100
+33,swap_blocks,"Swap the two blocks using the empty mat, pressing the button after each move.",0,0,0,0.0,0,100
+33,swap_blocks,"Swap the two blocks using the empty mat, pressing the button after each move.",1,1,23671,0.5440483578110276,100,100
+33,swap_blocks,"Swap the two blocks using the empty mat, pressing the button after each move.",2,2,0,0.0,0,100
+33,swap_blocks,"Swap the two blocks using the empty mat, pressing the button after each move.",3,3,230,0.005286262612333081,3,100
+33,swap_blocks,"Swap the two blocks using the empty mat, pressing the button after each move.",4,5,19608,0.4506653795766393,100,100
+34,sweep_blocks,"Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks.",0,0,0,0.0,0,100
+34,sweep_blocks,"Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks.",1,1,710,0.011702653700346136,8,100
+34,sweep_blocks,"Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks.",2,2,49900,0.822482281193341,100,100
+34,sweep_blocks,"Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks.",3,3,0,0.0,0,100
+34,sweep_blocks,"Pick up the broom, hand it over to the right hand, then use the dustpan to sweep the blocks.",4,5,10060,0.16581506510631283,100,100
