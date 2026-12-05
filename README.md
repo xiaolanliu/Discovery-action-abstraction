@@ -1,32 +1,23 @@
 # Action Abstraction
 
-Project website: **https://xiaolanliu.github.io/Discovery-action-abstraction/**
+**Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation**
 
-A research presentation of temporally extended action abstractions and shared bimanual motion structure across manipulation tasks.
+Project website: https://xiaolanliu.github.io/Discovery-action-abstraction/
 
-This repository contains the static project website, curated demonstration videos, figures, aggregate task statistics, and recorded routing probabilities. Training and inference implementations, model weights, raw robot datasets, and local monitoring services are not included.
+This repository contains the static paper website, selected manuscript figures, curated demonstration videos, aggregate task statistics, and recorded routing probabilities. It does not contain training or inference implementations, model checkpoints, the manuscript source, or the paper PDF. The Paper and Code resource buttons are intentionally disabled pending release.
 
-## Website contents
+## Page structure
 
-- Three complete demonstrations with synchronized, seekable skill timelines.
-- A shared-skill gallery, with Skill 2 selected by default, and learned geometric templates.
-- Six complete held-out demonstrations with original temporal boundaries and camera selection.
-- Three recorded successful closed-loop simulation episodes and their actual routing probabilities.
-- A real-world towel-manipulation figure; its example-specific skill IDs are distinguished from those of the simulation model.
-- The complete task–skill frame-fraction matrix for 35 tasks and 3,500 demonstrations.
+- Full paper title, method introduction, and the manuscript's framework figure.
+- Shared kinematic templates, joint skill-and-boundary inference, and causal expert execution.
+- Main experimental focus: RoboDojo benchmark results, complete demonstrations, cross-task shared skills, temporal structure, recorded routing, and corpus coverage. The interactive explorer's default view is Skill 2.
+- Expert prediction-error analysis and the RoboDojo memory/refinement ablation.
+- Compact supporting RoboTwin and real-robot evaluations.
 
-The featured demonstrations are qualitative examples. They do not replace corpus-level or closed-loop evaluation. Skill names describe observed motion statistics and are not predefined semantic training labels.
+The 35-task / 3,500-demonstration explorer describes the RoboDojo training corpus; the reported benchmark evaluation covers 42 tasks. The figures and quantitative results follow the supplied manuscript. Qualitative recordings retain their original protocol and are not an estimate of overall success.
 
-## Local preview
+## Preview and publishing
 
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
+The site is buildless. Serve this directory with a static HTTP server; video seeking requires byte-range support. GitHub Pages publishes the root of the `main` branch with Jekyll disabled by `.nojekyll`. All display resources use relative paths.
 
-Open `http://127.0.0.1:8000/`. The site is buildless and has no package dependencies. All paths are relative so the page works at a GitHub Pages project URL.
-
-## Publishing
-
-GitHub Pages serves the root of the `main` branch. `.nojekyll` disables Jekyll processing. No application server or access to the original data directories is required.
-
-The page structure was informed by the ACAP project presentation, with original implementation and our own research materials.
+The page's presentation was informed by ACAP and Ocula; its implementation and research content are independent. Self-hosted Inter fonts are distributed under the license in `assets/fonts/OFL.txt`.

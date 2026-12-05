@@ -4,6 +4,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const pretty=s=>s.replaceAll('_',' ').replace(/\b\w/g,c=>c.toUpperCase());
 const seconds=n=>`${Number(n).toFixed(1)} s`;
 let DATA,selectedSkill=2,selectedCase,preferredTask=null;
+const initializedPanels=new Set(['skills']);
 const titleMap={fold_clothes:'Cloth folding',organize_table:'Table organization',sweep_blocks:'Bimanual sweeping',fill_pen_holder:'Pen-holder organization',hang_mugs:'Mug hanging',match_and_pick_from_conveyor:'Conveyor matching'};
 const taskTitle=t=>titleMap[t.slug]||pretty(t.slug);
 const taskById=id=>DATA.tasks.find(t=>t.id===id);
@@ -131,16 +132,44 @@ function renderMatrix(){
  const query=$('matrixSearch').value.trim().toLowerCase();
  const tasks=DATA.tasks.filter(t=>`${taskTitle(t)} ${t.slug} ${t.instruction}`.toLowerCase().includes(query));
  $('coverageTable').innerHTML=`<thead><tr><th scope="col">Manipulation task</th>${DATA.modes.map(m=>`<th scope="col" style="color:${m.color}">Skill ${m.id}</th>`).join('')}</tr></thead><tbody>${tasks.map(t=>`<tr><td>${esc(taskTitle(t))}</td>${t.fractions.map((f,k)=>f>0?`<td class="matrix-cell"><button type="button" style="--color:${color(k)};--fraction:${f}" data-task="${t.id}" data-skill="${k}" aria-label="${esc(taskTitle(t))}, Skill ${k}: ${(100*f).toFixed(1)} percent. View a representative segment.">${(100*f).toFixed(1)}%</button></td>`:'<td class="matrix-cell zero">—</td>').join('')}</tr>`).join('')||'<tr><td colspan="6" class="empty-row">No matching tasks.</td></tr>'}</tbody>`;
- $('coverageTable').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{selectSkill(Number(b.dataset.skill),Number(b.dataset.task));$('skills').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}));
+ $('coverageTable').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{showExperimentPanel('skills');selectSkill(Number(b.dataset.skill),Number(b.dataset.task));$('robodojo-explorer').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}));
+}
+function showExperimentPanel(id,moveFocus=false){
+ const valid=['skills','temporal','execution','coverage'];if(!valid.includes(id))return;
+ for(const panelId of valid){
+  const panel=$(panelId),active=panelId===id;panel.hidden=!active;
+  if(!active)panel.querySelectorAll('video').forEach(v=>v.pause());
+ }
+ $('explorerTabs').querySelectorAll('button').forEach(b=>{
+  const active=b.dataset.panel===id;b.setAttribute('aria-selected',String(active));b.tabIndex=active?0:-1;if(active&&moveFocus)b.focus();
+ });
+ if(!initializedPanels.has(id)){
+  if(id==='temporal')buildTemporal();
+  if(id==='execution')buildExecution();
+  if(id==='coverage'){renderMatrix();$('matrixSearch').addEventListener('input',renderMatrix);}
+  initializedPanels.add(id);
+ }
+ requestAnimationFrame(()=>{if(id==='skills')drawTemplate();if(id==='execution')DATA.execution.forEach(c=>$(`execution-${c.id}`)?.refresh?.());});
+}
+function buildExplorer(){
+ const tabs=[...$('explorerTabs').querySelectorAll('button')];
+ tabs.forEach((b,index)=>{
+  b.addEventListener('click',()=>showExperimentPanel(b.dataset.panel));
+  b.addEventListener('keydown',event=>{
+   let next;if(event.key==='ArrowRight')next=(index+1)%tabs.length;else if(event.key==='ArrowLeft')next=(index+tabs.length-1)%tabs.length;else if(event.key==='Home')next=0;else if(event.key==='End')next=tabs.length-1;else return;
+   event.preventDefault();showExperimentPanel(tabs[next].dataset.panel,true);
+  });
+ });
+ document.querySelectorAll('.mobile-nav a').forEach(a=>a.addEventListener('click',()=>a.closest('details').open=false));
 }
 async function init(){
  try{
   const response=await fetch('data/site.json');if(!response.ok)throw new Error(`Data request returned ${response.status}`);DATA=await response.json();
-  const t=DATA.totals;$('dataStrip').innerHTML=fact(t.tasks,'manipulation tasks')+fact(t.episodes.toLocaleString('en-US'),'demonstrations')+fact(t.skills,'discovered skills')+fact('1.86M','demonstration frames');
-  buildHero();buildSkills();buildTemporal();buildExecution();renderMatrix();$('matrixSearch').addEventListener('input',renderMatrix);
-  let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{drawTemplate();DATA.execution.forEach(c=>$(`execution-${c.id}`).refresh());},120);});
-  document.querySelectorAll('video').forEach(v=>v.addEventListener('error',()=>{const card=v.closest('.card-video,.episode-video');if(card&&!card.querySelector('.video-error')){const msg=document.createElement('span');msg.className='video-error';msg.textContent='Unable to load this video. Please reload the page.';card.append(msg);}}));
+  const t=DATA.totals;$('dataStrip').innerHTML=fact(t.tasks,'training tasks')+fact(t.episodes.toLocaleString('en-US'),'demonstrations')+fact(t.skills,'learned skills')+fact('1.86M','frames');
+  buildHero();buildSkills();buildExplorer();
+  let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{drawTemplate();if(initializedPanels.has('execution'))DATA.execution.forEach(c=>$(`execution-${c.id}`)?.refresh?.());},120);});
+  document.addEventListener('error',event=>{const v=event.target;if(v.tagName!=='VIDEO')return;const card=v.closest('.card-video,.episode-video');if(card&&!card.querySelector('.video-error')){const msg=document.createElement('span');msg.className='video-error';msg.textContent='Unable to load this video. Please reload the page.';card.append(msg);}},true);
   $('pageStatus').textContent='';window.projectReady=true;
- }catch(error){console.error(error);$('pageStatus').textContent='The demonstration data could not be loaded. Please refresh the page.';window.projectError=String(error);}
+ }catch(error){console.error(error);$('pageStatus').textContent='The RoboDojo explorer could not be loaded. Please refresh the page.';window.projectError=String(error);}
 }
 init();
