@@ -135,7 +135,7 @@ function renderMatrix(){
  $('coverageTable').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{showExperimentPanel('skills');selectSkill(Number(b.dataset.skill),Number(b.dataset.task));$('robodojo-explorer').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});}));
 }
 function showExperimentPanel(id,moveFocus=false){
- const valid=['skills','temporal','execution','coverage'];if(!valid.includes(id))return;
+ const valid=['skills','temporal','coverage'];if(!valid.includes(id))return;
  for(const panelId of valid){
   const panel=$(panelId),active=panelId===id;panel.hidden=!active;
   if(!active)panel.querySelectorAll('video').forEach(v=>v.pause());
@@ -145,11 +145,10 @@ function showExperimentPanel(id,moveFocus=false){
  });
  if(!initializedPanels.has(id)){
   if(id==='temporal')buildTemporal();
-  if(id==='execution')buildExecution();
   if(id==='coverage'){renderMatrix();$('matrixSearch').addEventListener('input',renderMatrix);}
   initializedPanels.add(id);
  }
- requestAnimationFrame(()=>{if(id==='skills')drawTemplate();if(id==='execution')DATA.execution.forEach(c=>$(`execution-${c.id}`)?.refresh?.());});
+ requestAnimationFrame(()=>{if(id==='skills')drawTemplate();});
 }
 function buildExplorer(){
  const tabs=[...$('explorerTabs').querySelectorAll('button')];
@@ -166,7 +165,7 @@ async function init(){
  try{
   const response=await fetch('data/site.json');if(!response.ok)throw new Error(`Data request returned ${response.status}`);DATA=await response.json();
   const t=DATA.totals;$('dataStrip').innerHTML=fact(t.tasks,'training tasks')+fact(t.episodes.toLocaleString('en-US'),'demonstrations')+fact(t.skills,'learned skills')+fact('1.86M','frames');
-  buildHero();buildSkills();buildExplorer();
+  buildHero();buildSkills();buildExplorer();buildExecution();initializedPanels.add('execution');
   let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{drawTemplate();if(initializedPanels.has('execution'))DATA.execution.forEach(c=>$(`execution-${c.id}`)?.refresh?.());},120);});
   document.addEventListener('error',event=>{const v=event.target;if(v.tagName!=='VIDEO')return;const card=v.closest('.card-video,.episode-video');if(card&&!card.querySelector('.video-error')){const msg=document.createElement('span');msg.className='video-error';msg.textContent='Unable to load this video. Please reload the page.';card.append(msg);}},true);
   $('pageStatus').textContent='';window.projectReady=true;

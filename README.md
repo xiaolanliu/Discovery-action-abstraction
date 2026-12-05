@@ -10,9 +10,10 @@ This repository contains the static paper website, selected manuscript figures, 
 
 - Full paper title, method introduction, and the manuscript's framework figure.
 - Shared kinematic templates, joint skill-and-boundary inference, and causal expert execution.
-- Main experimental focus: RoboDojo complete demonstrations, cross-task shared skills, temporal structure, recorded routing, and corpus coverage. The interactive explorer's default view is Skill 2.
+- Main experimental focus: the RoboDojo interactive discovery explorer (default: Skill 2), followed by three complete demonstrations with synchronized skill timelines and the full corpus statistics.
 - Expert prediction-error analysis connecting discovered skills to complementary action capabilities.
 - Three real-robot recordings: a full-width towel sequence, followed by T-shirt and pants folding side by side. The supplied H.264 video streams are preserved in faststart MP4 containers.
+- A default-visible RoboDojo closed-loop evaluation section after the real-robot recordings: three successful recorded episodes, clickable executed-expert sequences, and synchronized five-expert routing probabilities. The discovery tabs do not hide these recordings.
 - A consolidated quantitative summary at the end, ordered RoboTwin, RoboDojo, and real-robot results. No standalone benchmark leaderboard or routing-ablation table is shown.
 
 The 35-task / 3,500-demonstration explorer describes the RoboDojo training corpus; the reported benchmark evaluation covers 42 tasks. The figures and quantitative results follow the supplied manuscript. Qualitative recordings retain their original protocol and are not an estimate of overall success.
